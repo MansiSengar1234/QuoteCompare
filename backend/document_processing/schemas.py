@@ -17,6 +17,7 @@ class DocumentFormat(StrEnum): #It inherits from StrEnum
     PNG = "png"
     JPG = "jpg"
     JPEG = "jpeg"
+    UNKNOWN = "unknown"
 
 
 class ProcessingStatus(StrEnum):
